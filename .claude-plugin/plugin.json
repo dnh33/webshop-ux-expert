@@ -1,7 +1,7 @@
 {
   "name": "webshop-ux-expert",
-  "description": "Expert webshop UX consultant providing data-backed conversion optimization, agentic commerce patterns, technical implementation guidance, accessibility compliance, and comprehensive 2026 e-commerce best practices. Includes an autonomous consultant agent with browser auditing and a deep knowledge skill with 7 reference domains.",
-  "version": "1.0.0",
+  "description": "Expert webshop UX consultant and jewelry dropshipping scout for the Danish market. Includes conversion optimization, agentic commerce, accessibility compliance, autonomous jewelry trend research, supplier evaluation, margin calculations with Danish VAT, EU/REACH compliance assessment, and competitive analysis. Two autonomous agents with browser auditing plus deep knowledge skills with 14 reference domains.",
+  "version": "2.0.0",
   "author": {
     "name": "Webshop UX Research Team"
   },
@@ -15,6 +15,14 @@
     "web-design",
     "shopify",
     "checkout",
-    "product-page"
+    "product-page",
+    "jewelry",
+    "dropshipping",
+    "danish-market",
+    "trend-analysis",
+    "supplier-evaluation",
+    "eu-compliance",
+    "reach-regulation",
+    "product-research"
   ]
 }
