@@ -66,6 +66,47 @@ A comprehensive knowledge base loaded during webshop development work. Includes:
 
 **Triggers on:** "optimize webshop", "e-commerce UX", "product page", "checkout flow", "shopping cart", "agentic commerce", "webshop accessibility"
 
+### Agent: `jewelry-dropshipping-scout`
+
+An autonomous product researcher that scouts jewelry dropshipping opportunities for the Danish market. Runs real-time web research and delivers structured reports.
+
+**5 Operating Modes:**
+
+| Mode | Trigger | What It Does |
+|------|---------|-------------|
+| Market Scan | "find jewelry opportunities" | Researches TikTok, Pinterest, Google Trends, Instagram. Scores categories 0-100. Checks suppliers. Calculates DKK margins. Saves full report. |
+| Category Deep-Dive | "analyze pearl jewelry in Denmark" | Trend data, competitive landscape (Pilgrim, Pernille Corydon...), supplier options, full margin calc with 25% moms. |
+| Supplier Evaluation | "evaluate CJdropshipping" | 8-factor scorecard (/40), samples 10 products, Danish landed cost breakdown, compliance check. |
+| Product Validation | "should I sell minimalist gold rings?" | Trend verification, competitive check, margin math, EU/REACH compliance, go/no-go recommendation. |
+| Trend Report | "weekly jewelry trends" | Scans all platforms, categorizes emerging/rising/peak/declining, seasonal context, action items. |
+
+**Built-in Knowledge:**
+- Danish consumer psychographics and DKK pricing psychology (299, 399, 499, 699...)
+- Full margin calculator with 25% Danish VAT, shipping, customs, packaging, payment fees, return reserve
+- EU REACH compliance (nickel limits, testing standards, labeling requirements)
+- Competitor positioning map (Pilgrim, Pernille Corydon, Maanesten, Maria Black, Julie Sandlau, Sif Jakobs)
+- Supplier comparison (CJdropshipping, Spocket, Modalyst, AliExpress, Nordic wholesale)
+- Danish seasonal calendar (Jul = 30-40% of annual jewelry sales)
+
+**Reports saved to:** `./jewelry-research/` with subdirectories for market-scans, categories, suppliers, trends, products.
+
+### Skill: `jewelry-dropshipping-intelligence`
+
+Deep reference knowledge for the jewelry scout agent, organized across 8 reference files:
+
+| File | Content |
+|------|---------|
+| `danish-market-analysis.md` | Consumer behavior, cultural values, market leaders, pricing psychology |
+| `eu-jewelry-compliance.md` | REACH regulations, nickel limits, customs/duty rates, labeling, consumer protection |
+| `dropshipping-economics.md` | Full cost structure templates, margin benchmarks, pricing frameworks |
+| `trend-research-guide.md` | TikTok/Pinterest/Google Trends/Instagram scouting techniques, scoring system |
+| `supplier-database.md` | CJdropshipping, Spocket, Modalyst, AliExpress, Nordic wholesale evaluations |
+| `competitive-intelligence.md` | Competitor analysis checklist, gap identification, positioning strategies |
+| `seasonal-strategy.md` | Month-by-month calendar, inventory timing, promotional planning |
+| `danish-dropshipping-partners.md` | Danish logistics, payment processors, legal requirements, tech stack |
+
+> The jewelry agent is also available as a **standalone plugin** at [jewelry-dropshipping-scout](https://github.com/dnh33/jewelry-dropshipping-scout).
+
 ## Installation
 
 ### From Claude Code CLI
